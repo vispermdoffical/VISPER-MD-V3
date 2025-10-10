@@ -8,8 +8,8 @@ function convertToBool(text, fault = 'true') {
 module.exports = {
 
 SESSION_ID: process.env.SESSION_ID === undefined ? 'PUT SESSION ID HERE' : process.env.SESSION_ID, 
-PORT: process.env.PORT === undefined ? '8000' : process.env.PORT,    
-SESSION_NAME: process.env.SESSION_NAME === undefined ? 'vispermd' : process.env.SESSION_NAME, 
+PORT: process.env.PORT === undefined ? 'U0w7WAcIrOLcNDpl0iunJ5P4HAfbv93RiB8T' : process.env.PORT,    
+SESSION_NAME: process.env.SESSION_NAME === undefined ? 'subasinimanoja-max' : process.env.SESSION_NAME, 
 
 };
 
